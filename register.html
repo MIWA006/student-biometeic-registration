@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | Biometric Attendance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Biometric Student Time & Attendance System</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="attendance.html">Attendance</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="form-container">
+    <h2>Student Registration</h2>
+    <form action="backend/register.php" method="POST">
+      <label for="name">Full Name</label>
+      <input type="text" name="name" required />
+
+      <label for="matric">Matric Number</label>
+      <input type="text" name="matric" required />
+
+      <label for="email">Email</label>
+      <input type="email" name="email" required />
+
+      <label for="password">Password</label>
+      <input type="password" name="password" required />
+
+      <label for="fingerprint">Fingerprint ID</label>
+      <input type="text" name="fingerprint" placeholder="Scan fingerprint..." readonly />
+
+      <a href="scan.html" class="btn scan-btn">Scan Fingerprint</a>
+      <button type="submit" class="btn">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </div>
+</body>
+</html>

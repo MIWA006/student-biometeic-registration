@@ -1,0 +1,243 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+  background-color:rgb(1, 70, 1);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header h1,
+header h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: rgb(7, 212, 243);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: rgb(3, 88, 3);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  background-color: #038f1f;
+  color: #e4e4e4;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.hero .btn:hover {
+  background-color: #044e03ff;
+}
+
+/* ===== Form Container ===== */
+.form-container {
+  width: 400px;
+  max-width: 90%;
+  background-color:white;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgb(6, 158, 6);
+  text-align: center;
+}
+
+.form-container h2 {
+  margin-bottom: 15px;
+  color: #295727;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  text-align: left;
+  font-weight: 500;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #025a18;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  border-color: #104702ff;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: rgb(6, 85, 41)ff;
+  color: rgb(1, 6, 3);
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgb(11, 57, 0);
+}
+
+.scan-btn {
+  background-color: #08622eff;
+}
+
+.scan-btn:hover {
+  background-color: #085a2bff;
+}
+
+.back-link {
+  display: block;
+  margin-top: 15px;
+  color: #057205;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Scanner Box ===== */
+.scanner-box {
+  margin-top: 20px;
+}
+
+.scanner-box img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+/* ===== Attendance Table ===== */
+table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background-color: rgb(36, 100, 1);
+  color: white;
+  font-weight: bold;
+}
+
+table tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* ===== About Page ===== */
+.about-container {
+  width: 80%;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.about-container h2 {
+  margin-bottom: 15px;
+  color: #144d01;
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: rgb(0, 70, 7);
+  color: white;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-container {
+    width: 90%;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
